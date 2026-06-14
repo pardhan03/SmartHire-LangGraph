@@ -3,3 +3,6 @@ langchain
 langchain-ollama
 python-dotenv
 typing-extensions
+fastapi
+uvicorn
+pydantic
